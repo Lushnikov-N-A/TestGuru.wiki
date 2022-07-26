@@ -1,1 +1,1 @@
-(https://photos.google.com/photo/AF1QipNOoau6qBGag30irrmn63jEcM1704JBPyaMDPeg)
+https://photos.google.com/photo/AF1QipNOoau6qBGag30irrmn63jEcM1704JBPyaMDPeg
